@@ -11,7 +11,6 @@ This page explains how to perform various operations in the Calculator app in la
 5. Press the symbol "=". 
 6. To add more than two numbers, do the steps (2) thru (5).
 
-
 ## II. Subtraction operation
 
 1. Open the Calculator App.
