@@ -1,6 +1,6 @@
-# User Guide for Calculator Mobile App
+# User Guide for Calculator App in Laptop
 
-This page explains how to perform various operations in the Calculator mobile app.
+This page explains how to perform various operations in the Calculator app in laptop.
 
 ## I. Addition operation
 
@@ -38,6 +38,20 @@ This page explains how to perform various operations in the Calculator mobile ap
 5. Press the symbol "=". 
 6. To divide more than two numbers, do the steps (2) thru (5).
 
-## Percentage conversion
+## V. Percentage conversion
 
-1. 
+1. Open the Calculator App.
+2. Enter the number.
+3. Press the symbol "%".
+
+## VI. Squaring operation
+
+1. Open the Calculator App.
+2. Enter the number.
+3. Press the symbol "x2".
+
+## VII. Square root operation
+
+1. Open the Calculator App.
+2. Enter the number.
+3. Press the symbol "2√x".
