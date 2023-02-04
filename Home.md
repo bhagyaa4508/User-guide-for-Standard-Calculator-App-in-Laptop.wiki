@@ -89,4 +89,5 @@ The below table shows the summary of the mentioned operations with examples:
 | 1/x | Used to find the inverse of the numbers | 1/29 = 0.0345 |
 
 For more information, please refer the below youtube link:
+
 [Video explaining various operataions in a standard calculator](https://youtu.be/x-2HjO4iGXI)
